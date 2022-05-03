@@ -1,4 +1,4 @@
-# Pasos para subir el código
+## Pasos para subir el código
 
 > **git add .** (El punto es añadir todo, pero se puede especificar el nombre del fichero que queremos añadir)
 
@@ -6,13 +6,13 @@
 
 > **git push** (Se suben los ficheros al repositorio remoto)
 
-# Para bajar los cambios en el repositorio remoto
+## Para bajar los cambios en el repositorio remoto
 
 > **git pull** (Para bajar cambios en los archivos o nuevos archivos)
 
 > **git fecth** (Lo mismo que pull pero también baja las ramas nuevas)
 
-# Ramas
+## Ramas
 
 > **git branch "nombre_rama"** (Para crear una rama nueva)
 
